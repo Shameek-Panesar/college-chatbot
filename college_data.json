@@ -1,0 +1,231 @@
+{
+  "college": {
+    "name": "SRM Institute of Science and Technology",
+    "established": 1999,
+    "location": "Kattankulathur, Tamil Nadu, India",
+    "phone": "Contact us throught our site",
+    "email": "srm.helpdesk@srmist.edu.in",
+    "website": "SRMIST.edu.in",
+    "about": "SRM Institute of Technology is a premier institution offering undergraduate and postgraduate programs in Engineering, Science, Commerce, and Arts. With state-of-the-art infrastructure and experienced faculty, we shape the future of tomorrow."
+  },
+  "courses": [
+    {
+      "id": "21CSE202J",
+      "name": "B.Tech Computer Science & Engineering",
+      "short_name": "B.Tech CSE",
+      "department": "Engineering",
+      "duration": "4 years",
+      "seats": 600,
+      "fees_per_year": 355000,
+      "total_tuition_fees": 1900000,
+      "eligibility": {
+        "min_percentage": 60,
+        "required_subjects": ["Physics", "Chemistry", "Mathematics"],
+        "accepted_qualifications": ["12th", "Diploma"],
+        "entrance_exam": "SRMJEEE"
+      },
+      "description": "A comprehensive program covering algorithms, data structures, software engineering and Databse management.",
+      "career_prospects": ["Software Engineer", "Data Scientist", "System Analyst", "AI/ML Engineer"]
+    },
+    {
+      "id": "ME102",
+      "name": "B.Tech Mechanical Engineering",
+      "short_name": "B.Tech ME",
+      "department": "Engineering",
+      "duration": "4 years",
+      "seats": 90,
+      "fees_per_year": 80000,
+      "total_fees": 320000,
+      "eligibility": {
+        "min_percentage": 55,
+        "required_subjects": ["Physics", "Chemistry", "Mathematics"],
+        "accepted_qualifications": ["12th", "Diploma"],
+        "entrance_exam": "SRMJEEE"
+      },
+      "description": "Covers thermodynamics, fluid mechanics, machine design, manufacturing processes, and robotics.",
+      "career_prospects": ["Mechanical Engineer", "Design Engineer", "Production Manager", "R&D Engineer"]
+    },
+    {
+      "id": "EC103",
+      "name": "B.Tech Electronics & Communication Engineering",
+      "short_name": "B.Tech ECE",
+      "department": "Engineering",
+      "duration": "4 years",
+      "seats": 90,
+      "fees_per_year": 80000,
+      "total_fees": 320000,
+      "eligibility": {
+        "min_percentage": 55,
+        "required_subjects": ["Physics", "Chemistry", "Mathematics"],
+        "accepted_qualifications": ["12th", "Diploma"],
+        "entrance_exam": "JEE Main / State CET (optional)"
+      },
+      "description": "Focuses on analog/digital electronics, signal processing, VLSI design, and telecommunications.",
+      "career_prospects": ["Electronics Engineer", "Telecom Engineer", "Embedded Systems Developer", "IoT Specialist"]
+    },
+    {
+      "id": "BCA201",
+      "name": "Bachelor of Computer Applications",
+      "short_name": "BCA",
+      "department": "Computer Applications",
+      "duration": "3 years",
+      "seats": 60,
+      "fees_per_year": 55000,
+      "total_fees": 165000,
+      "eligibility": {
+        "min_percentage": 50,
+        "required_subjects": ["Mathematics (preferred)"],
+        "accepted_qualifications": ["12th (any stream)"],
+        "entrance_exam": "None (Merit-based)"
+      },
+      "description": "Industry-oriented program in software development, database management, web technologies, and networking.",
+      "career_prospects": ["Web Developer", "Software Developer", "Database Administrator", "IT Analyst"]
+    },
+    {
+      "id": "MBA301",
+      "name": "Master of Business Administration",
+      "short_name": "MBA",
+      "department": "Management",
+      "duration": "2 years",
+      "seats": 60,
+      "fees_per_year": 90000,
+      "total_fees": 180000,
+      "eligibility": {
+        "min_percentage": 50,
+        "required_subjects": [],
+        "accepted_qualifications": ["Bachelor's Degree (any discipline)"],
+        "entrance_exam": "CAT / MAT / CMAT (preferred)"
+      },
+      "description": "Specializations available in Finance, Marketing, HR, Operations, and Business Analytics.",
+      "career_prospects": ["Business Manager", "Marketing Executive", "Financial Analyst", "HR Manager"]
+    },
+    {
+      "id": "MCA302",
+      "name": "Master of Computer Applications",
+      "short_name": "MCA",
+      "department": "Computer Applications",
+      "duration": "2 years",
+      "seats": 45,
+      "fees_per_year": 70000,
+      "total_fees": 140000,
+      "eligibility": {
+        "min_percentage": 55,
+        "required_subjects": ["Mathematics at graduation level preferred"],
+        "accepted_qualifications": ["Bachelor's Degree (BCA/B.Sc/B.Com with Maths)"],
+        "entrance_exam": "State MCA CET (optional)"
+      },
+      "description": "Advanced program in software engineering, system design, AI, and enterprise application development.",
+      "career_prospects": ["Software Developer", "System Architect", "Cloud Engineer", "Technical Lead"]
+    },
+    {
+      "id": "BSC401",
+      "name": "B.Sc Computer Science",
+      "short_name": "B.Sc CS",
+      "department": "Science",
+      "duration": "3 years",
+      "seats": 60,
+      "fees_per_year": 40000,
+      "total_fees": 120000,
+      "eligibility": {
+        "min_percentage": 50,
+        "required_subjects": ["Physics", "Mathematics"],
+        "accepted_qualifications": ["12th (Science stream)"],
+        "entrance_exam": "None (Merit-based)"
+      },
+      "description": "Covers core CS concepts, programming, databases, and applied mathematics in a science framework.",
+      "career_prospects": ["Programmer", "Data Analyst", "IT Support", "Junior Developer"]
+    },
+    {
+      "id": "BCOM501",
+      "name": "Bachelor of Commerce",
+      "short_name": "B.Com",
+      "department": "Commerce",
+      "duration": "3 years",
+      "seats": 80,
+      "fees_per_year": 30000,
+      "total_fees": 90000,
+      "eligibility": {
+        "min_percentage": 45,
+        "required_subjects": ["Accountancy", "Business Studies (preferred)"],
+        "accepted_qualifications": ["12th (Commerce/Arts/Science)"],
+        "entrance_exam": "None (Merit-based)"
+      },
+      "description": "Covers accounting, taxation, economics, business law, and financial management.",
+      "career_prospects": ["Accountant", "CA Aspirant", "Finance Executive", "Bank Officer"]
+    }
+  ],
+  "counselling": {
+    "steps": [
+      "Fill the online application form",
+      "Upload required documents",
+      "Pay application fee",
+      "Attend counselling (if shortlisted)",
+      "Receive admission letter",
+      "Pay course fees and confirm seat"
+    ],
+    "application_fee": 1500,
+    "documents_required": [
+      "10th Marksheet",
+      "12th / Graduation Marksheet",
+      "Transfer Certificate",
+      "Character Certificate",
+      "Passport size photographs (4)",
+      "Aadhar Card / ID proof",
+      "Caste Certificate (if applicable)",
+      "Migration Certificate (if from other board)"
+    ],
+    "important_dates": {
+      "application_start": "2026-06-01",
+      "application_end": "2026-07-31",
+      "counselling_date": "2026-08-10",
+      "classes_start": "2026-08-25"
+    }
+  },
+  "scholarships": [
+    {
+      "name": "Merit Scholarship",
+      "criteria": "Students getting rank below 400 in SRMJEEE",
+      "benefit": "50% fee waiver per year"
+    },
+    {
+      "name": "SC/ST Scholarship",
+      "criteria": "Students belonging to SC/ST category",
+      "benefit": "Up to 50% fee waiver (subject to government norms)"
+    },
+    {
+      "name": "Sports Quota",
+      "criteria": "National/State level sports achievers",
+      "benefit": "15% fee waiver + priority admission"
+    }
+   
+  ],
+  "hostel": {
+    "available": true,
+    "boys_hostel_fee_per_year": 60000,
+    "girls_hostel_fee_per_year": 65000,
+    "facilities": ["Wi-Fi", "24/7 Security", "Mess facility", "Laundry", "Recreation room", "Medical room"],
+    "capacity": "500 students"
+  },
+  "faqs": [
+    {
+      "question": "Is there a management quota?",
+      "answer": "We have no Idea but some may contact you for the money and we might provide you the seat"
+    },
+    {
+      "question": "Is lateral entry available?",
+      "answer": "Yes, lateral entry to 2nd year B.Tech is available for Diploma holders with 55% or above marks."
+    },
+    {
+      "question": "What is the medium of instruction?",
+      "answer": "English is the primary medium of instruction for all programs."
+    },
+    {
+      "question": "Does the college offer placement assistance?",
+      "answer": "Yes, we have an active Training & Placement Cell with 200+ recruiting companies including TCS, Infosys, Wipro, HCL, Cognizant, and many more."
+    },
+    {
+      "question": "Is there a library?",
+      "answer": "Yes, our central library has 50,000+ books, e-journals, and 24/7 digital access."
+    }
+  ]
+}
